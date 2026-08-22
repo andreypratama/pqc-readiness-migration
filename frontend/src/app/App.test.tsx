@@ -4,16 +4,15 @@ import { describe, expect, it } from 'vitest';
 import { App } from './App';
 
 describe('App', () => {
-  it('shows the mockup shell heading, section navigation, and submit preview route', () => {
+  it('shows the role landing and light-first zone labels', () => {
     render(<App />);
 
     expect(
       screen.getByRole('heading', {
-        name: /kementerian contoh nasional/i,
+        name: /choose a demo role/i,
       }),
     ).toBeInTheDocument();
-    expect(screen.getByRole('navigation', { name: /assessment sections/i })).toBeInTheDocument();
-    expect(screen.getAllByRole('link', { name: /continue assessment/i }).length).toBeGreaterThan(0);
-    expect(screen.getByRole('link', { name: /submit preview/i })).toBeInTheDocument();
+    expect(screen.getByRole('heading', { name: /entity area/i })).toBeInTheDocument();
+    expect(screen.getByRole('heading', { name: /restricted internal area/i })).toBeInTheDocument();
   });
 });

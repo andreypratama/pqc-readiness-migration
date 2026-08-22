@@ -31,9 +31,11 @@
 
 .top-bar h1,
 .hero-card h2,
-.page-section h2 {
+.page-section h2,
+.role-card h3,
+.landing-hero h1 {
   margin: 0;
-  font-family: Georgia, "Times New Roman", serif;
+  font-family: "Lexend", "Segoe UI", sans-serif;
   letter-spacing: 0.01em;
 }
 
@@ -57,6 +59,13 @@
   display: grid;
   grid-template-columns: 280px minmax(0, 1fr) 300px;
   gap: 20px;
+  align-items: start;
+}
+
+.shell-body--content-only {
+  grid-template-columns: minmax(0, 1fr);
+  max-width: 1240px;
+  margin: 0 auto;
 }
 
 .nav-panel,
@@ -69,6 +78,14 @@
 
 .content-panel {
   padding: 24px;
+}
+
+.content-panel--bare {
+  padding: 0;
+  background: transparent;
+  border: 0;
+  box-shadow: none;
+  backdrop-filter: none;
 }
 
 .panel-card,
@@ -128,26 +145,27 @@
 
 .status-chip {
   border: 1px solid transparent;
+  font-weight: 600;
 }
 
 .tone-neutral,
 .pill {
   color: var(--text);
-  background: rgba(255, 255, 255, 0.08);
+  background: #e2e8f0;
 }
 
 .tone-good {
-  color: #092715;
+  color: #166534;
   background: var(--good);
 }
 
 .tone-warn {
-  color: #3c2300;
+  color: #92400e;
   background: var(--warn);
 }
 
 .tone-danger {
-  color: #380804;
+  color: #991b1b;
   background: var(--danger);
 }
 
@@ -164,14 +182,15 @@
 
 .primary-link,
 .primary-button {
-  color: #1a1305;
-  background: linear-gradient(135deg, #f0ca7d, #c68f35);
+  color: #ffffff;
+  background: #0369a1;
   border: 0;
 }
 
 .secondary-link {
-  border: 1px solid rgba(101, 201, 214, 0.35);
-  color: var(--cyan);
+  border: 1px solid #cbd5e1;
+  color: #0f172a;
+  background: #ffffff;
 }
 
 .primary-link:hover,
@@ -206,6 +225,68 @@
   color: var(--muted);
 }
 
+.landing-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.5fr) minmax(320px, 0.8fr);
+  gap: 24px;
+  align-items: stretch;
+  padding: 28px;
+  border-radius: var(--radius-lg);
+  background:
+    radial-gradient(circle at top right, rgba(14, 165, 233, 0.16), transparent 34%),
+    linear-gradient(135deg, #ffffff, #eff6ff);
+  border: 1px solid var(--line);
+  box-shadow: var(--shadow);
+}
+
+.landing-callout,
+.role-card {
+  padding: 20px;
+  border-radius: var(--radius-lg);
+  background: var(--panel);
+  border: 1px solid var(--line);
+  box-shadow: var(--shadow);
+}
+
+.role-landing {
+  display: grid;
+  gap: 28px;
+}
+
+.landing-callout {
+  display: grid;
+  gap: 16px;
+  align-content: start;
+}
+
+.landing-stat-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.role-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.role-card {
+  display: grid;
+  gap: 14px;
+  align-content: start;
+}
+
+.role-card p {
+  margin: 0;
+  color: var(--muted);
+}
+
+.role-card .primary-link {
+  margin-top: 6px;
+  justify-self: start;
+}
+
 .metric-grid,
 .maturity-grid {
   display: grid;
@@ -225,6 +306,10 @@
   justify-content: space-between;
   gap: 16px;
   align-items: start;
+}
+
+.simple-nav-item {
+  align-items: center;
 }
 
 .table-wrapper {
@@ -281,6 +366,14 @@
   .nav-panel {
     order: 2;
   }
+
+  .role-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .landing-hero {
+    grid-template-columns: 1fr;
+  }
 }
 
 @media (max-width: 720px) {
@@ -303,7 +396,10 @@
 
   .metric-grid,
   .maturity-grid,
-  .detail-grid {
+  .detail-grid,
+  .landing-stat-grid,
+  .role-grid,
+  .landing-hero {
     grid-template-columns: 1fr;
   }
 

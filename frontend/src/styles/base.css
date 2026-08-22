@@ -12,10 +12,11 @@ body {
   margin: 0;
   color: var(--text);
   background:
-    radial-gradient(circle at top left, rgba(101, 201, 214, 0.17), transparent 32%),
-    radial-gradient(circle at top right, rgba(214, 167, 86, 0.18), transparent 24%),
-    linear-gradient(180deg, #0d1620 0%, #091018 100%);
-  font-family: "Segoe UI", "Helvetica Neue", sans-serif;
+    radial-gradient(circle at top left, rgba(14, 165, 233, 0.06), transparent 28%),
+    linear-gradient(180deg, #f8fafc 0%, #eef3f9 100%);
+  font-family: "Source Sans 3", "Segoe UI", "Helvetica Neue", sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
 }
 
 body::before {
@@ -23,10 +24,10 @@ body::before {
   inset: 0;
   content: "";
   background-image:
-    linear-gradient(rgba(255, 255, 255, 0.04) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
-  background-size: 32px 32px;
-  mask-image: linear-gradient(180deg, rgba(0, 0, 0, 0.65), transparent);
+    linear-gradient(rgba(15, 23, 42, 0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(15, 23, 42, 0.03) 1px, transparent 1px);
+  background-size: 36px 36px;
+  mask-image: linear-gradient(180deg, rgba(0, 0, 0, 0.12), transparent);
   pointer-events: none;
 }
 
@@ -37,4 +38,10 @@ a {
 
 button {
   font: inherit;
+}
+
+a:focus-visible,
+button:focus-visible {
+  outline: 3px solid #0f172a;
+  outline-offset: 3px;
 }

@@ -18,10 +18,10 @@ export function EntityDashboardPage() {
           </p>
         </div>
         <div className="hero-actions">
-          <Link className="primary-link" to="/assessment">
+          <Link className="primary-link" to="/entity-admin/assessment">
             Continue Assessment
           </Link>
-          <Link className="secondary-link" to="/assessment/review">
+          <Link className="secondary-link" to="/entity-admin/assessment/review">
             Open validation view
           </Link>
         </div>

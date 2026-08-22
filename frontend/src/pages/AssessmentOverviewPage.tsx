@@ -12,7 +12,7 @@ export function AssessmentOverviewPage() {
             <p className="eyebrow">Assessment workspace</p>
             <h2>Stay oriented across K1-K5, evidence, and pre-submission validation.</h2>
           </div>
-          <Link className="primary-link" to="/assessment/k1">
+          <Link className="primary-link" to="/entity-admin/assessment/k1">
             Resume next step
           </Link>
         </div>

@@ -77,7 +77,7 @@ export const mockAssessment = {
     {
       key: 'k1',
       title: 'K1 Identity',
-      href: '/assessment/k1',
+      href: '/entity-admin/assessment/k1',
       summary: 'Organization master profile and respondents are mapped.',
       progress: '4 of 5 prompts complete',
       tone: 'good',
@@ -85,7 +85,7 @@ export const mockAssessment = {
     {
       key: 'k2',
       title: 'K2 Organization Profile',
-      href: '/assessment/k2',
+      href: '/entity-admin/assessment/k2',
       summary: 'Supplier profile and migration team details still need confirmation.',
       progress: '11 of 15 prompts complete',
       tone: 'warn',
@@ -93,7 +93,7 @@ export const mockAssessment = {
     {
       key: 'k3',
       title: 'K3 Systems & Crypto Inventory',
-      href: '/assessment/k3',
+      href: '/entity-admin/assessment/k3',
       summary: 'System inventory is broad, but CBOM coverage is uneven.',
       progress: '247 systems, 31 CBOM gaps',
       tone: 'warn',
@@ -101,7 +101,7 @@ export const mockAssessment = {
     {
       key: 'k4',
       title: 'K4 Risk Assessment',
-      href: '/assessment/k4',
+      href: '/entity-admin/assessment/k4',
       summary: 'Derived quantum-risk views are available for priority systems.',
       progress: '87 systems assessed this cycle',
       tone: 'danger',
@@ -109,7 +109,7 @@ export const mockAssessment = {
     {
       key: 'k5',
       title: 'K5 Maturity',
-      href: '/assessment/k5',
+      href: '/entity-admin/assessment/k5',
       summary: 'Maturity ladder shows governance ahead of inventory fidelity.',
       progress: '8 domains reviewed',
       tone: 'good',
